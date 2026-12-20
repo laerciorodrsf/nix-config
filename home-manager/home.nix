@@ -11,6 +11,7 @@
     ./tui/dev-tools.nix
     ./tui/git.nix
     ./tui/ssh.nix
+    ./tui/core.nix
   ];
 
   nixpkgs.config.allowUnfree = true;
