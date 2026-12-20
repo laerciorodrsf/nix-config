@@ -5,7 +5,8 @@
 }: {
   imports = [
     ./hardware-configuration.nix
-    ./infra/privacy.nix
+    ./system/privacy.nix
+    ./system/nvidia.nix
   ];
 
   # Bootloader
