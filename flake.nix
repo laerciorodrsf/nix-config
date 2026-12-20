@@ -4,7 +4,7 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     yandex-browser = {
-      url = "github:laerciorodrsf/yandex-browser-nix";
+      url = "git+https://github.com/laerciorodrsf/yandex-browser-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
