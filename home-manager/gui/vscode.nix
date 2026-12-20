@@ -4,6 +4,8 @@
     profiles.default = {
       extensions = with pkgs.vscode-extensions; [
         jnoortheen.nix-ide
+        dart-code.dart-code
+        dart-code.flutter
       ];
     };
   };
