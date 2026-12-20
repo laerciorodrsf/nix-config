@@ -40,7 +40,28 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "yandex-browser": "yandex-browser"
+      }
+    },
+    "yandex-browser": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797775190,
+        "narHash": "sha256-5E2rAb/vBFLcsxen3WqoTVKVQ+hRc01MegGrKj2c4WA=",
+        "owner": "laerciorodrsf",
+        "repo": "yandex-browser-nix",
+        "rev": "8d6bbea75723ebb10be02607b462fafd275f7efe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "laerciorodrsf",
+        "repo": "yandex-browser-nix",
+        "type": "github"
       }
     }
   },
