@@ -12,7 +12,7 @@
     # Power management (RTX 3050 Mobile / Ampere supports fine-grained offloading)
     powerManagement = {
       enable = true;
-      finegrained = true;
+      finegrained = false;
     };
 
     # Use the open-source kernel module (recommended for Turing/Ampere and newer)
