@@ -5,6 +5,7 @@
     discord
     yandex-browser
     protonplus
+    tor-browser
   ];
 
   home.pointerCursor = {
