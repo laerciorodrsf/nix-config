@@ -47,7 +47,7 @@
   users.users."laercio" = {
     isNormalUser = true;
     description = "Laércio";
-    extraGroups = ["networkmanager" "wheel"];
+    extraGroups = ["networkmanager" "wheel" "podman"];
   };
 
   # Nix & nixpkgs
@@ -62,6 +62,12 @@
     wget
     git
   ];
+
+  # Podman
+  virtualisation.podman = {
+    enable = true;
+    defaultNetwork.settings = { dns_enabled = true; };
+  };
 
   system.stateVersion = "26.11";
 }
