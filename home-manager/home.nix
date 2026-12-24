@@ -7,6 +7,7 @@
 }: {
   imports = [
     ./gui/vscode.nix
+    ./gui/flatpak.nix
     ./gui/core.nix
     ./tui/dev-tools.nix
     ./tui/git.nix
