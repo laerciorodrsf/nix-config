@@ -9,6 +9,7 @@
     helium
     ayugram-desktop
     hydralauncher
+    burpsuite
   ];
 
   home.pointerCursor = {

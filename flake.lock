@@ -60,11 +60,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798209006,
-        "narHash": "sha256-mbOuoYjCRmKxJ7taVeRSJgNMmRZpK32xopcRD/YC5IA=",
+        "lastModified": 1798224804,
+        "narHash": "sha256-MFVAh8zboc59/fO75uULQOJu/TCeSw33dKC0O1pMyZo=",
         "owner": "laerciorodrsf",
         "repo": "nur-packages",
-        "rev": "a92424cd19275cfa0a30c22d2cd1815d9253d277",
+        "rev": "bdbfcb5ea74800b3afe8b7d358165a697c60a911",
         "type": "github"
       },
       "original": {
