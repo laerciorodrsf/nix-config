@@ -58,7 +58,6 @@
   nix.settings.experimental-features = ["nix-command" "flakes"];
 
   # System programs & packages
-  programs.firefox.enable = true;
   programs.steam.enable = true;
   environment.systemPackages = with pkgs; [
     vim
