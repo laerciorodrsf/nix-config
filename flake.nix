@@ -3,8 +3,8 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
-    yandex-browser = {
-      url = "git+https://github.com/laerciorodrsf/yandex-browser-nix";
+    nur-packages = {
+      url = "github:laerciorodrsf/nur-packages";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
@@ -17,7 +17,7 @@
     self,
     nixpkgs,
     home-manager,
-    yandex-browser,
+    nur-packages,
     nix-flatpak,
     ...
   } @ inputs: {
@@ -27,7 +27,7 @@
         modules = [
           {
             nixpkgs.config.allowUnfree = true;
-            nixpkgs.overlays = [ yandex-browser.overlays.default ];
+            nixpkgs.overlays = [nur-packages.overlays.default];
           }
           nix-flatpak.nixosModules.nix-flatpak
           ./configuration.nix
@@ -40,7 +40,7 @@
         pkgs = import nixpkgs {
           system = "x86_64-linux";
           config.allowUnfree = true;
-          overlays = [yandex-browser.overlays.default];
+          overlays = [nur-packages.overlays.default];
         };
         extraSpecialArgs = {inherit inputs;};
         modules = [

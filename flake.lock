@@ -53,32 +53,32 @@
         "type": "github"
       }
     },
-    "root": {
-      "inputs": {
-        "home-manager": "home-manager",
-        "nix-flatpak": "nix-flatpak",
-        "nixpkgs": "nixpkgs",
-        "yandex-browser": "yandex-browser"
-      }
-    },
-    "yandex-browser": {
+    "nur-packages": {
       "inputs": {
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1797776775,
-        "narHash": "sha256-panhu5McHadbdowzVGTomtXZN7+W0oWGww+z6fpYhEU=",
-        "ref": "refs/heads/master",
-        "rev": "ae25174f94684cc6d04f53781964e670f23bf24c",
-        "revCount": 2,
-        "type": "git",
-        "url": "https://github.com/laerciorodrsf/yandex-browser-nix"
+        "lastModified": 1798209006,
+        "narHash": "sha256-mbOuoYjCRmKxJ7taVeRSJgNMmRZpK32xopcRD/YC5IA=",
+        "owner": "laerciorodrsf",
+        "repo": "nur-packages",
+        "rev": "a92424cd19275cfa0a30c22d2cd1815d9253d277",
+        "type": "github"
       },
       "original": {
-        "type": "git",
-        "url": "https://github.com/laerciorodrsf/yandex-browser-nix"
+        "owner": "laerciorodrsf",
+        "repo": "nur-packages",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "home-manager": "home-manager",
+        "nix-flatpak": "nix-flatpak",
+        "nixpkgs": "nixpkgs",
+        "nur-packages": "nur-packages"
       }
     }
   },

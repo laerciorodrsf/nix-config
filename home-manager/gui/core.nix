@@ -7,6 +7,7 @@
     protonplus
     tor-browser
     qbittorrent
+    helium
   ];
 
   home.pointerCursor = {
