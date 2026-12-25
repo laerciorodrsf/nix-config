@@ -6,6 +6,7 @@
     yandex-browser
     protonplus
     tor-browser
+    qbittorrent
   ];
 
   home.pointerCursor = {
