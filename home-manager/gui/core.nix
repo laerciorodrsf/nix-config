@@ -7,6 +7,8 @@
     tor-browser
     qbittorrent
     helium
+    ayugram-desktop
+    hydralauncher
   ];
 
   home.pointerCursor = {
