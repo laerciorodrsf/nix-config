@@ -8,7 +8,6 @@
     qbittorrent
     helium
     ayugram-desktop
-    hydralauncher
     burpsuite
   ];
 
