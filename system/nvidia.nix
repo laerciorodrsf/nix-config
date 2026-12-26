@@ -1,6 +1,11 @@
-{config, ...}: {
+{config, pkgs, ...}: {
   # Enable hardware graphics acceleration
-  hardware.graphics.enable = true;
+  hardware.graphics = {
+    enable = true;
+    extraPackages = with pkgs; [
+      intel-media-driver
+    ];
+  };
 
   # Load nvidia driver for Xorg and Wayland
   services.xserver.videoDrivers = ["modesetting" "nvidia"];
@@ -12,7 +17,7 @@
     # Power management (RTX 3050 Mobile / Ampere supports fine-grained offloading)
     powerManagement = {
       enable = true;
-      finegrained = false;
+      finegrained = true;
     };
 
     # Use the open-source kernel module (recommended for Turing/Ampere and newer)
